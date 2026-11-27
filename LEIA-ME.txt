@@ -1,0 +1,11 @@
+NUMERITO — versão 7.0
+
+Abra index.html no navegador (mantenha os arquivos juntos). Para instalar como PWA, publique esta pasta em um servidor HTTPS ou execute localmente com python -m http.server 8000 e acesse http://localhost:8000.
+
+Estrutura: index.html (interface e CSS), questions.js (geração de questões), app.js (jogo e progresso), capivara.png (mascote já definido), manifest e service worker (PWA). Não há dependências externas. O progresso é salvo localmente; esta versão mantém a chave de progresso da versão 4.0 no mesmo navegador e endereço. Não há login, ranking público nem sincronização.
+
+A fase 1 usa quiz com três opções, a fase 2 alterna resposta digitada e verdadeiro/falso e a fase 3 usa quiz de revisão com cronômetro opcional. O conteúdo de frações inclui multiplicação de natural por fração. As questões são geradas pelo app, não copiadas do Wordwall. Referências de mecânica: https://wordwall.net/pt/resource/1908079 e https://wordwall.net/pt/resource/53895580.
+
+Antes da publicação: revisar conteúdo com a ONG e professores, testar em celulares reais, verificar registro de nome, preparar política de privacidade e empacotar para as lojas. A versão não está publicada oficialmente.
+
+Nova identidade sem papel pautado: tela de abertura, menu de atividades em lista e interface de exercícios. A chave de progresso foi preservada.
