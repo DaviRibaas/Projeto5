@@ -1,0 +1,16 @@
+NUMERITO — versão de apresentação
+
+Para jogar, abra Numerito_Apresentacao.html no navegador (arquivo independente).
+Este ZIP contém a versão com arquivos separados, para estudar e editar o código.
+Para testar como PWA, hospede os arquivos juntos em HTTPS ou execute nesta pasta:
+  python -m http.server 8000
+Depois abra http://localhost:8000. O service worker prepara os arquivos para uso offline após a primeira visita bem-sucedida.
+
+Funcionalidades: 7 conteúdos, 21 fases, cinco questões por fase, quiz, resposta digitada, verdadeiro/falso, cronômetro opcional, quatro minijogos com três rodadas, revisão de erros, moedas virtuais, acessórios do retrato, conquistas e exportação CSV.
+Pontuação das fases: 10 pontos por acerto no melhor resultado; a diferença em relação ao recorde anterior também vira moedas. Minijogos com pelo menos 2 rodadas corretas rendem 10 moedas. Não há dinheiro real.
+O relatório contabiliza respostas de fases finalizadas e revisões, e registra rodadas completas de minijogos separadamente. Os dados ficam no navegador; não há cadastro, servidor de usuários ou painel remoto. Em um dispositivo compartilhado, os resultados não são individuais. A nova versão utiliza uma chave própria de armazenamento e inicia com progresso zerado.
+
+Arquivos: index.html (interface e estilos), questions.js (gerador de questões), app.js (navegação, jogos, armazenamento), capivara.png (mascote), manifest.webmanifest e sw.js (PWA), ícones.
+Não publicado nas lojas. Validação pedagógica com a instituição, teste em aparelhos físicos e empacotamento/publicação ainda pendentes.
+
+Para abrir diretamente sem instalar ou extrair dependências, utilize o arquivo Numerito_Corrigido.html (versão autônoma).
